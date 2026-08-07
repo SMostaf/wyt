@@ -1,0 +1,16 @@
+name = "ai-thinks-of-you"
+account_id = "68e4287a5a21c83b437a52a666957e9d"
+main = "worker/index.ts"
+compatibility_date = "2024-08-01"
+
+[assets]
+directory = "./dist"
+not_found_handling = "single-page-application"
+binding = "ASSETS"
+
+[[kv_namespaces]]
+binding = "STORE"
+id = "REPLACE_AFTER_KV_CREATE"
+
+[observability]
+enabled = true
